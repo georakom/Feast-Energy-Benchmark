@@ -1,0 +1,16 @@
+method,label,run,seconds,rows
+pandas,default,1,1.79,610949
+pandas,default,2,1.07,610949
+pandas,default,3,0.83,610949
+pandas,default,4,0.83,610949
+pandas,default,5,0.88,610949
+sql,default,1,9.93,610949
+sql,default,2,8.86,610949
+sql,default,3,8.81,610949
+sql,default,4,8.94,610949
+sql,default,5,10.12,610949
+feast,default,1,174.51,610949
+feast,default,2,178.0,610949
+feast,default,3,179.53,610949
+feast,default,4,183.14,610949
+feast,default,5,184.1,610949
